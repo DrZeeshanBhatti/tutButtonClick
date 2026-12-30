@@ -1,0 +1,42 @@
+# Gradle files
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration file (SDK path, etc.)
+local.properties
+
+# Android Studio / IntelliJ IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Kotlin compiler cache / error logs
+.kotlin/
+
+# Native / C++ build outputs
+.cxx/
+.externalNativeBuild/
+
+# Generated APKs, AABs, and logs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.log
+captures/
+outputs/
+app/release/
+
+# Signing credentials & keystores
+*.jks
+*.keystore
+key.properties
+
+# OS / temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*~
